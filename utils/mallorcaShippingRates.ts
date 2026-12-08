@@ -15,7 +15,7 @@ export const mallorcaShippingRates: ShippingRate[] = [
   { postalCode: "07680", distanceKm: 13, shipping: 12 }, // Porto cristo
   { postalCode: "07580", distanceKm: 13, shipping: 18 }, // Capdepera
   { postalCode: "07570", distanceKm: 14, shipping: 19 }, // Artà
-  { postalCode: "07560", distanceKm: 14, shipping: 19 }, // Cala Ratjada
+  { postalCode: "07590", distanceKm: 14, shipping: 19 }, // Cala Ratjada
   { postalCode: "07589", distanceKm: 14, shipping: 11 }, // canyamel
 
   // Zona B (10-20 km)
@@ -91,12 +91,21 @@ export const mallorcaShippingRates: ShippingRate[] = [
   // ...añade aquí cualquier CP extra que necesites, siguiendo la misma lógica
 ];
 
+export function normalizePostalCode(code: string | null | undefined): string {
+  // Quita espacios, guiones y cualquier carácter que no sea dígito ("07 560", "07560 ", "07-560")
+  let digits = (code ?? "").replace(/\D/g, "");
+  // Muchos clientes extranjeros omiten el 0 inicial ("7560" -> "07560")
+  if (digits.length === 4 && digits.startsWith("7")) digits = `0${digits}`;
+  return digits;
+}
+
 /**
  * Obtiene el coste de envío según el código postal.
  * @param code Código postal (5 dígitos)
  * @returns Coste de envío en euros o null si el código postal no está en la lista
  */
 export function getShippingByPostal(code: string): number | null {
-  const rate = mallorcaShippingRates.find((r) => r.postalCode === code);
+  const normalized = normalizePostalCode(code);
+  const rate = mallorcaShippingRates.find((r) => r.postalCode === normalized);
   return rate ? rate.shipping : null; // null => fuera de zona
 }

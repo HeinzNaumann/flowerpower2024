@@ -114,7 +114,7 @@
 import { useCartStore } from '~/stores/cart';
 import { computed, ref, watch, onMounted } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { getShippingByPostal } from '~/utils/mallorcaShippingRates';
+import { getShippingByPostal, normalizePostalCode } from '~/utils/mallorcaShippingRates';
 
 const cart = useCartStore();
 const { t } = useI18n();
@@ -162,7 +162,8 @@ const finalTotal = computed(() => {
 
 // Esta función será llamada desde checkout.vue cuando cambie el código postal
 defineExpose({
-  updateShipping: (zipCode: string) => {
+  updateShipping: (rawZipCode: string) => {
+    const zipCode = normalizePostalCode(rawZipCode);
     postalCode.value = zipCode;
     if (zipCode && zipCode.length === 5) {
       shippingCost.value = getShippingByPostal(zipCode);

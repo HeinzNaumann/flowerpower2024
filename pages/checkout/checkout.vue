@@ -364,7 +364,7 @@
 
 <script setup lang="ts">
 import CartSummary from '~/components/CartSummary.vue';
-import { getShippingByPostal } from '~/utils/mallorcaShippingRates';
+import { getShippingByPostal, normalizePostalCode } from '~/utils/mallorcaShippingRates';
 
 import { computed, reactive, ref, onMounted } from 'vue';
 import { CalendarDate, DateFormatter, getLocalTimeZone, type DateValue } from '@internationalized/date';
@@ -482,7 +482,7 @@ function clearError(field: string) {
 // Función para manejar el cambio en el código postal y actualizar los gastos de envío
 function handleZipCodeChange(event: Event) {
   const input = event.target as HTMLInputElement;
-  const zipCode = input.value;
+  const zipCode = normalizePostalCode(input.value);
   
   // Limpiar errores existentes
   clearError('zip');
@@ -514,7 +514,9 @@ const localePath = useLocalePath();
 
 // Validar el código postal cuando el usuario sale del campo
 function validateZipCode() {
-  const zipCode = form.zip;
+  const zipCode = normalizePostalCode(form.zip);
+  // Guardar el CP limpio para que se envíe normalizado en el pedido
+  if (zipCode.length === 5 && form.zip !== zipCode) form.zip = zipCode;
   clearError('zip');
   clearError('shipping');
   isShippingCostValid.value = false;

@@ -223,7 +223,7 @@
     "maxLength": "This field cannot be more than {max} characters long",
     "numeric": "This field can only contain numbers",
     "phone": "Please enter a valid phone number",
-    "postalCode": "Please enter a valid postal code",
+    "postalCode": "Please enter a 5-digit Mallorca postal code (e.g. 07560)",
     "date": "Please enter a valid date",
     "time": "Please enter a valid time"
   },
@@ -453,7 +453,7 @@
         "4": "Right to data portability"
       }
     },
-    "contact": "To exercise any of these rights or if you have questions about our privacy policy, please contact us at privacy{at}flowerpower.com"
+    "contact": "To exercise any of these rights or if you have questions about our privacy policy, please contact us at antonia{'@'}flowerpower.es"
   },
   "bouquetCarePage": {
     "title": "Bouquet Care",
@@ -588,7 +588,7 @@
       "lastName": "Last Name",
       "lastNamePlaceholder": "Your last name",
       "email": "Email",
-      "emailPlaceholder": "your.email{at}example.com",
+      "emailPlaceholder": "your.email{'@'}example.com",
       "phone": "Phone",
       "phonePlaceholder": "+34 XXX XXX XXX",
       "subject": "Subject",
@@ -798,7 +798,7 @@
       },
       "email": {
         "label": "Email",
-        "value": "info{at}flowerpower.com"
+        "value": "antonia{'@'}flowerpower.es"
       },
       "phone": {
         "label": "Phone",

@@ -38,7 +38,7 @@
           </div>
           <div>
             <h3 class="font-semibold mb-1">{{ $t('contact.info.email.title') }}</h3>
-            <a href="mailto:info{at}flowerpower.com" class="text-[#382C3E] hover:underline">info{at}flowerpower.com</a>
+            <a href="mailto:antonia@flowerpower.es" class="text-[#382C3E] hover:underline">antonia@flowerpower.es</a>
           </div>
         </div>
         

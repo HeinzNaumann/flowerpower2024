@@ -14,7 +14,7 @@ useHead({
         "@type": "LocalBusiness",
         "name": "Floristería Flower Power",
         "description": "Floristería en Cala Millor desde 1995. Especialistas en ramos de flores, plantas, centros de mesa y decoración floral. Entrega a domicilio en toda Mallorca.",
-        "image": "https://flowerpower.com/images/floristeria-flower-power-logo.jpg",
+        "image": "https://www.flowerpower.es/images/floristeria-flower-power-logo.jpg",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Calle Fetget, 3",
@@ -29,7 +29,7 @@ useHead({
           "longitude": 3.381246
         },
         "telephone": "+34 971 58 74 97",
-        "email": "info@flowerpower.com",
+        "email": "antonia@flowerpower.es",
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
@@ -53,7 +53,7 @@ useHead({
             "closes": "14:00"
           }
         ],
-        "url": "https://flowerpower.com",
+        "url": "https://www.flowerpower.es",
         "sameAs": [
           "https://www.facebook.com/FlowerPower.es",
           "https://www.instagram.com/floristeriaflowerpower",

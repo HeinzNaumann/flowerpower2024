@@ -267,7 +267,7 @@
     "maxLength": "Este campo no puede tener más de {max} caracteres",
     "numeric": "Este campo solo puede contener números",
     "phone": "Por favor, introduce un número de teléfono válido",
-    "postalCode": "Por favor, introduce un código postal válido",
+    "postalCode": "Introduce un código postal de Mallorca de 5 dígitos (ej. 07560)",
     "date": "Por favor, introduce una fecha válida",
     "time": "Por favor, introduce una hora válida"
   },
@@ -443,7 +443,7 @@
         "4": "Derecho a la portabilidad de tus datos"
       }
     },
-    "contact": "Para ejercer cualquiera de estos derechos o si tienes preguntas sobre nuestra política de privacidad, por favor contáctanos en privacy{at}flowerpower.com"
+    "contact": "Para ejercer cualquiera de estos derechos o si tienes preguntas sobre nuestra política de privacidad, por favor contáctanos en antonia{'@'}flowerpower.es"
   },
   "bouquetCarePage": {
     "title": "Cuidado de Ramos",
@@ -788,7 +788,7 @@
       },
       "email": {
         "label": "Correo electrónico",
-        "value": "info{at}flowerpower.com"
+        "value": "antonia{'@'}flowerpower.es"
       },
       "phone": {
         "label": "Teléfono",

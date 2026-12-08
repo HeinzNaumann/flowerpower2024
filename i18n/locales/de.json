@@ -1,4 +1,15 @@
 {
+  "validation": {
+    "required": "Dieses Feld ist erforderlich",
+    "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "minLength": "Dieses Feld muss mindestens {min} Zeichen lang sein",
+    "maxLength": "Dieses Feld darf höchstens {max} Zeichen lang sein",
+    "numeric": "Dieses Feld darf nur Zahlen enthalten",
+    "phone": "Bitte geben Sie eine gültige Telefonnummer ein",
+    "postalCode": "Bitte geben Sie eine 5-stellige Postleitzahl auf Mallorca ein (z. B. 07560)",
+    "date": "Bitte geben Sie ein gültiges Datum ein",
+    "time": "Bitte geben Sie eine gültige Uhrzeit ein"
+  },
   "welcome": "Willkommen",
   "underConstruction": {
     "heading": "Flower Power Website ist im Aufbau",
@@ -429,7 +440,7 @@
         "4": "Recht auf Datenübertragbarkeit"
       }
     },
-    "contact": "Um eines dieser Rechte auszuüben oder wenn Sie Fragen zu unserer Datenschutzrichtlinie haben, kontaktieren Sie uns bitte unter privacy{at}flowerpower.com"
+    "contact": "Um eines dieser Rechte auszuüben oder wenn Sie Fragen zu unserer Datenschutzrichtlinie haben, kontaktieren Sie uns bitte unter antonia{'@'}flowerpower.es"
   },
   "bouquetCarePage": {
     "title": "Blumenstraußpflege",
@@ -564,7 +575,7 @@
       "lastName": "Nachname",
       "lastNamePlaceholder": "Ihr Nachname",
       "email": "E-Mail",
-      "emailPlaceholder": "ihre.email{at}beispiel.com",
+      "emailPlaceholder": "ihre.email{'@'}beispiel.com",
       "phone": "Telefon",
       "phonePlaceholder": "+34 XXX XXX XXX",
       "subject": "Betreff",
@@ -774,7 +785,7 @@
       },
       "email": {
         "label": "E-Mail",
-        "value": "info{at}flowerpower.com"
+        "value": "antonia{'@'}flowerpower.es"
       },
       "phone": {
         "label": "Telefon",
